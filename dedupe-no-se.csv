@@ -1,0 +1,643 @@
+no_stop_place_id,se_stop_place_id,preferred_name_stop_place_id,preferred_name
+NSR:StopPlace:107,SSR:StopPlace:366976,SSR:StopPlace:366976,Högboda station
+NSR:StopPlace:111,SSR:StopPlace:366974,SSR:StopPlace:366974,Högboda station
+NSR:StopPlace:1153,SSR:StopPlace:327373,NSR:StopPlace:1153,Råde stasjon
+NSR:StopPlace:123,SSR:StopPlace:326856,NSR:StopPlace:123,Skarnes stasjon
+NSR:StopPlace:127,SSR:StopPlace:327057,NSR:StopPlace:127,Ski stasjon
+NSR:StopPlace:127,SSR:StopPlace:349592,NSR:StopPlace:127,Ski stasjon
+NSR:StopPlace:128,SSR:StopPlace:366966,SSR:StopPlace:366966,Edane station
+NSR:StopPlace:131,SSR:StopPlace:366964,SSR:StopPlace:366964,Edane station
+NSR:StopPlace:1338,SSR:StopPlace:327598,NSR:StopPlace:1338,Sarpsborg stasjon
+NSR:StopPlace:135,SSR:StopPlace:319019,SSR:StopPlace:319019,Enafors järnvägsstation
+NSR:StopPlace:139,SSR:StopPlace:318959,SSR:StopPlace:318959,Enafors järnvägsstation
+NSR:StopPlace:1407,SSR:StopPlace:328537,NSR:StopPlace:1407,Rygge E6
+NSR:StopPlace:141,SSR:StopPlace:347539,NSR:StopPlace:141,Hell stasjon
+NSR:StopPlace:144,SSR:StopPlace:347369,NSR:StopPlace:144,Skansen stasjon
+NSR:StopPlace:180,SSR:StopPlace:347681,NSR:StopPlace:180,Meråker stasjon
+NSR:StopPlace:184,SSR:StopPlace:357163,SSR:StopPlace:357163,Hallsbergs resecentrum
+NSR:StopPlace:188,SSR:StopPlace:322131,SSR:StopPlace:322131,Hallsbergs resecentrum
+NSR:StopPlace:192,SSR:StopPlace:327192,NSR:StopPlace:192,Halden stasjon
+NSR:StopPlace:193,SSR:StopPlace:366992,SSR:StopPlace:366992,Fagerås resecentrum
+NSR:StopPlace:196,SSR:StopPlace:366991,SSR:StopPlace:366991,Fagerås resecentrum
+NSR:StopPlace:198,SSR:StopPlace:327149,NSR:StopPlace:198,Halden stasjon
+NSR:StopPlace:203,SSR:StopPlace:327248,NSR:StopPlace:203,Moss stasjon
+NSR:StopPlace:203,SSR:StopPlace:349675,NSR:StopPlace:203,Moss stasjon
+NSR:StopPlace:204,SSR:StopPlace:327189,NSR:StopPlace:204,Moss stasjon
+NSR:StopPlace:204,SSR:StopPlace:349760,NSR:StopPlace:204,Moss stasjon
+NSR:StopPlace:229,SSR:StopPlace:347510,NSR:StopPlace:229,Hommelvik stasjon
+NSR:StopPlace:239,SSR:StopPlace:327535,NSR:StopPlace:239,Fredrikstad stasjon
+NSR:StopPlace:239,SSR:StopPlace:349962,NSR:StopPlace:239,Fredrikstad stasjon
+NSR:StopPlace:243,SSR:StopPlace:327487,NSR:StopPlace:243,Fredrikstad stasjon
+NSR:StopPlace:2509,SSR:StopPlace:327371,NSR:StopPlace:2509,Svinesundsparken
+NSR:StopPlace:2520,SSR:StopPlace:326415,NSR:StopPlace:2520,Fangeveien
+NSR:StopPlace:2523,SSR:StopPlace:326477,NSR:StopPlace:2523,Sørli
+NSR:StopPlace:2525,SSR:StopPlace:326535,NSR:StopPlace:2525,Båt Holm
+NSR:StopPlace:253,SSR:StopPlace:347576,NSR:StopPlace:253,Hegra stasjon
+NSR:StopPlace:2534,SSR:StopPlace:326601,NSR:StopPlace:2534,Remmen
+NSR:StopPlace:2539,SSR:StopPlace:326665,NSR:StopPlace:2539,Rødsveien
+NSR:StopPlace:2542,SSR:StopPlace:326722,NSR:StopPlace:2542,Park Hotell
+NSR:StopPlace:2547,SSR:StopPlace:320938,NSR:StopPlace:2547,Marcus Thranes gate
+NSR:StopPlace:2551,SSR:StopPlace:326827,NSR:StopPlace:2551,Skofabrikken
+NSR:StopPlace:2554,SSR:StopPlace:326870,NSR:StopPlace:2554,Stranda
+NSR:StopPlace:2559,SSR:StopPlace:326922,NSR:StopPlace:2559,Halden politistasjon
+NSR:StopPlace:2562,SSR:StopPlace:326981,NSR:StopPlace:2562,Halden bussterminal
+NSR:StopPlace:2562,SSR:StopPlace:327025,NSR:StopPlace:2562,Halden bussterminal
+NSR:StopPlace:2566,SSR:StopPlace:321674,NSR:StopPlace:2566,Kulturkvartalet
+NSR:StopPlace:2569,SSR:StopPlace:321710,NSR:StopPlace:2569,Parken
+NSR:StopPlace:2572,SSR:StopPlace:318963,NSR:StopPlace:2572,Snippen Halden
+NSR:StopPlace:2662,SSR:StopPlace:326787,NSR:StopPlace:2662,Busterud
+NSR:StopPlace:2952,SSR:StopPlace:353028,NSR:StopPlace:2952,Sarpsborg bussterminal
+NSR:StopPlace:2997,SSR:StopPlace:327329,NSR:StopPlace:2997,Hellekleiva
+NSR:StopPlace:2998,SSR:StopPlace:327113,NSR:StopPlace:2998,Sponvikakrysset
+NSR:StopPlace:3,SSR:StopPlace:347627,NSR:StopPlace:3,Gudå stasjon
+NSR:StopPlace:3000,SSR:StopPlace:327279,NSR:StopPlace:3000,Svinesund nord
+NSR:StopPlace:3019,SSR:StopPlace:328336,NSR:StopPlace:3019,Lekevollkrysset E6
+NSR:StopPlace:3019,SSR:StopPlace:353067,NSR:StopPlace:3019,Lekevollkrysset E6
+NSR:StopPlace:337,SSR:StopPlace:326344,NSR:StopPlace:337,Oslo S
+NSR:StopPlace:34,SSR:StopPlace:331983,SSR:StopPlace:331983,Duved
+NSR:StopPlace:345,SSR:StopPlace:335226,SSR:StopPlace:335226,Undersåker järnvägsstation
+NSR:StopPlace:346,SSR:StopPlace:335144,SSR:StopPlace:335144,Undersåker järnvägsstation
+NSR:StopPlace:350,SSR:StopPlace:331995,SSR:StopPlace:331995,Järpen järnvägsstation
+NSR:StopPlace:353,SSR:StopPlace:331937,SSR:StopPlace:331937,Järpen järnvägsstation
+NSR:StopPlace:374,SSR:StopPlace:305489,SSR:StopPlace:305489,Göteborg Centralstation
+NSR:StopPlace:384,SSR:StopPlace:327147,NSR:StopPlace:384,Vestby stasjon
+NSR:StopPlace:387,SSR:StopPlace:327107,NSR:StopPlace:387,Vestby stasjon
+NSR:StopPlace:39,SSR:StopPlace:363951,SSR:StopPlace:363951,Duved järnvägsstation
+NSR:StopPlace:405,SSR:StopPlace:350240,SSR:StopPlace:350240,Arvika station
+NSR:StopPlace:408,SSR:StopPlace:350151,SSR:StopPlace:350151,Arvika station
+NSR:StopPlace:4091,SSR:StopPlace:326602,NSR:StopPlace:4091,Sørumsand stasjon
+NSR:StopPlace:416,SSR:StopPlace:347467,NSR:StopPlace:416,Vikhammer stasjon
+NSR:StopPlace:42437,SSR:StopPlace:327755,NSR:StopPlace:42437,Marienborg stasjon
+NSR:StopPlace:44738,SSR:StopPlace:336777,NSR:StopPlace:44738,Hegramo
+NSR:StopPlace:451,SSR:StopPlace:326474,NSR:StopPlace:451,Lillestrøm stasjon
+NSR:StopPlace:452,SSR:StopPlace:326913,SSR:StopPlace:326913,Välsviken station
+NSR:StopPlace:454,SSR:StopPlace:326848,SSR:StopPlace:326848,Välsviken station
+NSR:StopPlace:46655,SSR:StopPlace:310861,SSR:StopPlace:310861,Storlien järnvägsstation
+NSR:StopPlace:47260,SSR:StopPlace:367599,NSR:StopPlace:47260,Bromsgård
+NSR:StopPlace:47427,SSR:StopPlace:328222,NSR:StopPlace:47427,Narvik bussterminal
+NSR:StopPlace:47427,SSR:StopPlace:367600,NSR:StopPlace:47427,Narvik bussterminal
+NSR:StopPlace:485,SSR:StopPlace:331572,SSR:StopPlace:331572,Östersund Centralstation
+NSR:StopPlace:48751,SSR:StopPlace:327796,NSR:StopPlace:48751,Fauske stasjon
+NSR:StopPlace:489,SSR:StopPlace:331694,SSR:StopPlace:331694,Östersund Centralstation
+NSR:StopPlace:492,SSR:StopPlace:352526,SSR:StopPlace:352526,Östersund Västra Station
+NSR:StopPlace:495,SSR:StopPlace:336028,SSR:StopPlace:336028,Västra Station
+NSR:StopPlace:496,SSR:StopPlace:341676,SSR:StopPlace:341676,Öxnered station
+NSR:StopPlace:499,SSR:StopPlace:341597,SSR:StopPlace:341597,Öxnered station
+NSR:StopPlace:510,SSR:StopPlace:327854,NSR:StopPlace:510,Bodø stasjon
+NSR:StopPlace:525,SSR:StopPlace:346941,SSR:StopPlace:346941,Kil resecentrum
+NSR:StopPlace:527,SSR:StopPlace:313458,SSR:StopPlace:313458,Ånn järnvägsstation
+NSR:StopPlace:528,SSR:StopPlace:346803,SSR:StopPlace:346803,Kil resecentrum
+NSR:StopPlace:531,SSR:StopPlace:313313,SSR:StopPlace:313313,Ånn järnvägsstation
+NSR:StopPlace:532,SSR:StopPlace:329989,SSR:StopPlace:329989,Åre Resecentrum
+NSR:StopPlace:537,SSR:StopPlace:329796,SSR:StopPlace:329796,Åre Resecentrum
+NSR:StopPlace:540,SSR:StopPlace:326765,NSR:StopPlace:540,Årnes stasjon
+NSR:StopPlace:559,SSR:StopPlace:363872,SSR:StopPlace:363872,Åmotfors station
+NSR:StopPlace:562,SSR:StopPlace:363819,SSR:StopPlace:363819,Åmotfors station
+NSR:StopPlace:565,SSR:StopPlace:336999,SSR:StopPlace:336999,Mörsil järnvägsstation
+NSR:StopPlace:566,SSR:StopPlace:314840,NSR:StopPlace:566,Kornsjø stasjon
+NSR:StopPlace:567,SSR:StopPlace:329121,SSR:StopPlace:329121,Kumla jvstn
+NSR:StopPlace:570,SSR:StopPlace:333441,SSR:StopPlace:333441,Örebro Centralstation
+NSR:StopPlace:57541,SSR:StopPlace:334122,SSR:StopPlace:334122,Nordby köpcenter
+NSR:StopPlace:57542,SSR:StopPlace:325865,SSR:StopPlace:325865,Strömstad station
+NSR:StopPlace:57658,SSR:StopPlace:364347,SSR:StopPlace:364347,Jörn Busstation
+NSR:StopPlace:57667,SSR:StopPlace:312224,SSR:StopPlace:312224,Polcirkeln väg 95
+NSR:StopPlace:57671,SSR:StopPlace:359926,SSR:StopPlace:359926,Jörn Station
+NSR:StopPlace:57672,SSR:StopPlace:317013,SSR:StopPlace:317013,Skellefteå busstation
+NSR:StopPlace:57777,SSR:StopPlace:351373,SSR:StopPlace:351373,Riksgränsen station
+NSR:StopPlace:57778,SSR:StopPlace:331149,SSR:StopPlace:331149,Abisko östra
+NSR:StopPlace:57779,SSR:StopPlace:333032,SSR:StopPlace:333032,Kiruna malmbangård
+NSR:StopPlace:579,SSR:StopPlace:360601,SSR:StopPlace:360601,Väse station
+NSR:StopPlace:57963,SSR:StopPlace:324227,SSR:StopPlace:324227,Se Opp
+NSR:StopPlace:57964,SSR:StopPlace:330570,SSR:StopPlace:330570,Saltbacksvägen
+NSR:StopPlace:57965,SSR:StopPlace:329373,SSR:StopPlace:329373,Oslovägen
+NSR:StopPlace:57966,SSR:StopPlace:321747,SSR:StopPlace:321747,Norrtullsgatan
+NSR:StopPlace:57967,SSR:StopPlace:330697,SSR:StopPlace:330697,Nordby Kasen
+NSR:StopPlace:57968,SSR:StopPlace:330910,SSR:StopPlace:330910,Lassekas
+NSR:StopPlace:57969,SSR:StopPlace:330249,SSR:StopPlace:330249,Bygdegården
+NSR:StopPlace:57970,SSR:StopPlace:330032,SSR:StopPlace:330032,Dyne
+NSR:StopPlace:57971,SSR:StopPlace:329972,SSR:StopPlace:329972,Hogdals kyrka
+NSR:StopPlace:57972,SSR:StopPlace:328083,SSR:StopPlace:328083,Blomsholmsmotet
+NSR:StopPlace:57973,SSR:StopPlace:328008,SSR:StopPlace:328008,Källvik
+NSR:StopPlace:57974,SSR:StopPlace:330514,SSR:StopPlace:330514,Nordby
+NSR:StopPlace:57975,SSR:StopPlace:328153,SSR:StopPlace:328153,Baggeröd
+NSR:StopPlace:57976,SSR:StopPlace:330094,SSR:StopPlace:330094,Sörkilen
+NSR:StopPlace:57977,SSR:StopPlace:330832,SSR:StopPlace:330832,Sundby
+NSR:StopPlace:57978,SSR:StopPlace:330180,SSR:StopPlace:330180,Stenlid
+NSR:StopPlace:57979,SSR:StopPlace:327924,SSR:StopPlace:327924,Stene
+NSR:StopPlace:57980,SSR:StopPlace:324143,SSR:StopPlace:324143,Rörvik
+NSR:StopPlace:57981,SSR:StopPlace:329511,SSR:StopPlace:329511,Räddningsstationen
+NSR:StopPlace:57982,SSR:StopPlace:330642,SSR:StopPlace:330642,Nordby skola
+NSR:StopPlace:57983,SSR:StopPlace:321809,SSR:StopPlace:321809,Fredrikshaldsvägen
+NSR:StopPlace:57984,SSR:StopPlace:330447,SSR:StopPlace:330447,Svinesund syd
+NSR:StopPlace:57985,SSR:StopPlace:328728,SSR:StopPlace:328728,Bodalsvägen
+NSR:StopPlace:57986,SSR:StopPlace:330776,SSR:StopPlace:330776,Kullen
+NSR:StopPlace:57987,SSR:StopPlace:329911,SSR:StopPlace:329911,Värmlandsbro
+NSR:StopPlace:57990,SSR:StopPlace:348547,SSR:StopPlace:348547,"Grums, Nyängen"
+NSR:StopPlace:57991,SSR:StopPlace:350975,SSR:StopPlace:350975,"Sandviksvägen, Töcksfors"
+NSR:StopPlace:57992,SSR:StopPlace:366850,SSR:StopPlace:366850,Årjäng Busstation
+NSR:StopPlace:57993,SSR:StopPlace:356846,SSR:StopPlace:356846,Örebro Resecentrum
+NSR:StopPlace:57994,SSR:StopPlace:326572,SSR:StopPlace:326572,Västerås Centralstation
+NSR:StopPlace:57995,SSR:StopPlace:323577,SSR:StopPlace:323577,Cityterminalen
+NSR:StopPlace:57996,SSR:StopPlace:317373,SSR:StopPlace:317373,Karlstad busstation
+NSR:StopPlace:57997,SSR:StopPlace:309035,SSR:StopPlace:309035,Karlskoga busstation
+NSR:StopPlace:57998,SSR:StopPlace:305243,SSR:StopPlace:305243,"Knöstad bytespunkt, Säffle"
+NSR:StopPlace:57999,SSR:StopPlace:305826,SSR:StopPlace:305826,Malmö Centralstation
+NSR:StopPlace:58000,SSR:StopPlace:343839,SSR:StopPlace:343839,Göteborg Nils Ericsonterminal
+NSR:StopPlace:58001,SSR:StopPlace:315555,SSR:StopPlace:315555,Falkenberg E6 McDonald's
+NSR:StopPlace:58005,SSR:StopPlace:314861,SSR:StopPlace:314861,Tanumshede Rasta
+NSR:StopPlace:58006,SSR:StopPlace:345736,SSR:StopPlace:345736,Torp Terminalen
+NSR:StopPlace:58007,SSR:StopPlace:324136,SSR:StopPlace:324136,Varberg Norra Circle K
+NSR:StopPlace:58008,SSR:StopPlace:314917,SSR:StopPlace:314917,Helsingborg Centralstation
+NSR:StopPlace:58009,SSR:StopPlace:326241,SSR:StopPlace:326241,Halmstad C Resecentrum
+NSR:StopPlace:58010,SSR:StopPlace:330865,SSR:StopPlace:330865,Lund Centralstation
+NSR:StopPlace:58012,SSR:StopPlace:310055,SSR:StopPlace:310055,Strömstad norra hamnen
+NSR:StopPlace:581,SSR:StopPlace:365024,SSR:StopPlace:365024,Södra station
+NSR:StopPlace:58167,SSR:StopPlace:328439,NSR:StopPlace:58167,Mosseporten
+NSR:StopPlace:58167,SSR:StopPlace:353125,NSR:StopPlace:58167,Mosseporten
+NSR:StopPlace:58188,SSR:StopPlace:350331,SSR:StopPlace:350331,Kristinehamn resecentrum
+NSR:StopPlace:58211,SSR:StopPlace:326557,NSR:StopPlace:58211,Oslo lufthavn
+NSR:StopPlace:58234,SSR:StopPlace:327900,NSR:StopPlace:58234,Narvik stasjon
+NSR:StopPlace:58392,SSR:StopPlace:306020,SSR:StopPlace:306020,Malmö Centralstation
+NSR:StopPlace:58393,SSR:StopPlace:305826,SSR:StopPlace:305826,Malmö Centralstation
+NSR:StopPlace:58575,SSR:StopPlace:328033,NSR:StopPlace:58575,Rombak stasjon
+NSR:StopPlace:58576,SSR:StopPlace:328139,NSR:StopPlace:58576,Bjørnfjell stasjon
+NSR:StopPlace:58610,SSR:StopPlace:328080,NSR:StopPlace:58610,Katterat stasjon
+NSR:StopPlace:58611,SSR:StopPlace:333208,SSR:StopPlace:333208,Katterjåkk
+NSR:StopPlace:58612,SSR:StopPlace:331709,SSR:StopPlace:331709,Björkliden
+NSR:StopPlace:58613,SSR:StopPlace:329607,SSR:StopPlace:329607,Abisko Turist E10
+NSR:StopPlace:58614,SSR:StopPlace:355761,SSR:StopPlace:355761,Gällivare C/Resecentrum
+NSR:StopPlace:58615,SSR:StopPlace:357548,SSR:StopPlace:357548,Nattavaara Station
+NSR:StopPlace:58616,SSR:StopPlace:358100,SSR:StopPlace:358100,Murjek Järnvägsstation
+NSR:StopPlace:58617,SSR:StopPlace:330118,SSR:StopPlace:330118,Boden central
+NSR:StopPlace:58618,SSR:StopPlace:315126,SSR:StopPlace:315126,Sunderby Station
+NSR:StopPlace:58619,SSR:StopPlace:335537,SSR:StopPlace:335537,Luleå Centralstation
+NSR:StopPlace:58620,SSR:StopPlace:337670,SSR:StopPlace:337670,Älvsbyn Resecentrum
+NSR:StopPlace:58621,SSR:StopPlace:359870,SSR:StopPlace:359870,Jörn Station
+NSR:StopPlace:58622,SSR:StopPlace:361923,SSR:StopPlace:361923,Bastuträsk Station
+NSR:StopPlace:58623,SSR:StopPlace:340053,SSR:StopPlace:340053,Katrineholm Resecentrum
+NSR:StopPlace:58624,SSR:StopPlace:344688,SSR:StopPlace:344688,Umeå Centralstation
+NSR:StopPlace:58625,SSR:StopPlace:346403,SSR:StopPlace:346403,Örnsköldsvik ReseC
+NSR:StopPlace:58626,SSR:StopPlace:330863,SSR:StopPlace:330863,Kramfors
+NSR:StopPlace:58627,SSR:StopPlace:339851,SSR:StopPlace:339851,Katrineholm Resecentrum
+NSR:StopPlace:58628,SSR:StopPlace:355472,SSR:StopPlace:355472,Härnösand Central
+NSR:StopPlace:58629,SSR:StopPlace:332551,SSR:StopPlace:332551,Sundsvall Centralstation
+NSR:StopPlace:58630,SSR:StopPlace:344055,SSR:StopPlace:344055,Hudiksvalls station
+NSR:StopPlace:58631,SSR:StopPlace:337292,SSR:StopPlace:337292,Söderhamn resecentrum
+NSR:StopPlace:58632,SSR:StopPlace:347773,SSR:StopPlace:347773,Gävle Centralstation
+NSR:StopPlace:58633,SSR:StopPlace:306764,SSR:StopPlace:306764,Uppsala Centralstation
+NSR:StopPlace:58634,SSR:StopPlace:314072,SSR:StopPlace:314072,Arlanda central
+NSR:StopPlace:58635,SSR:StopPlace:304761,SSR:StopPlace:304761,Stockholm Centralstation
+NSR:StopPlace:58637,SSR:StopPlace:310345,SSR:StopPlace:310345,Brunflo järnvägsstation
+NSR:StopPlace:58638,SSR:StopPlace:325085,SSR:StopPlace:325085,Pilgrimstad järnvägsstation
+NSR:StopPlace:58639,SSR:StopPlace:365593,SSR:StopPlace:365593,Gällö järnvägsstation
+NSR:StopPlace:58641,SSR:StopPlace:312503,SSR:StopPlace:312503,Bräcke järnvägsstation
+NSR:StopPlace:58642,SSR:StopPlace:327745,SSR:StopPlace:327745,Ånge bstn
+NSR:StopPlace:58644,SSR:StopPlace:365754,SSR:StopPlace:365754,Ljungaverk jvg
+NSR:StopPlace:58645,SSR:StopPlace:366905,SSR:StopPlace:366905,Fränsta jvg
+NSR:StopPlace:58646,SSR:StopPlace:329978,SSR:StopPlace:329978,Torpshammar
+NSR:StopPlace:58647,SSR:StopPlace:366913,SSR:StopPlace:366913,Stöde jvg
+NSR:StopPlace:58648,SSR:StopPlace:330127,SSR:StopPlace:330127,Sundsvalls västra jvstn
+NSR:StopPlace:58651,SSR:StopPlace:333649,SSR:StopPlace:333649,Låktatjåkka
+NSR:StopPlace:58660,SSR:StopPlace:334051,SSR:StopPlace:334051,Södertälje syd
+NSR:StopPlace:58675,SSR:StopPlace:347184,SSR:StopPlace:347184,Vassijaure station
+NSR:StopPlace:58868,SSR:StopPlace:326718,NSR:StopPlace:58868,Årnes stasjon
+NSR:StopPlace:58916,SSR:StopPlace:315762,SSR:StopPlace:315762,Charlottenberg resecentrum
+NSR:StopPlace:58955,SSR:StopPlace:337552,SSR:StopPlace:337552,Stockholms södra
+NSR:StopPlace:58957,SSR:StopPlace:342893,SSR:StopPlace:342893,Vännäs Resecentrum
+NSR:StopPlace:591,SSR:StopPlace:310953,SSR:StopPlace:310953,Storlien järnvägsstation
+NSR:StopPlace:59180,SSR:StopPlace:320238,SSR:StopPlace:320238,Karlstad Centralstation
+NSR:StopPlace:59181,SSR:StopPlace:350467,SSR:StopPlace:350467,Kristinehamn resecentrum
+NSR:StopPlace:59182,SSR:StopPlace:333364,SSR:StopPlace:333364,Örebro Centralstation
+NSR:StopPlace:59183,SSR:StopPlace:314072,SSR:StopPlace:314072,Arlanda central
+NSR:StopPlace:59184,SSR:StopPlace:327794,SSR:StopPlace:327794,Arlanda terminal 4
+NSR:StopPlace:59185,SSR:StopPlace:350240,SSR:StopPlace:350240,Arvika station
+NSR:StopPlace:592,SSR:StopPlace:347717,NSR:StopPlace:592,Kopperå stasjon
+NSR:StopPlace:59222,SSR:StopPlace:348622,NSR:StopPlace:59222,Vippetangen ferjeterminal
+NSR:StopPlace:59248,SSR:StopPlace:323186,SSR:StopPlace:323186,Arlanda Sky City Terminal 5
+NSR:StopPlace:593,SSR:StopPlace:310861,SSR:StopPlace:310861,Storlien järnvägsstation
+NSR:StopPlace:59304,SSR:StopPlace:312252,SSR:StopPlace:312252,Flemingsberg
+NSR:StopPlace:59318,SSR:StopPlace:310953,SSR:StopPlace:310953,Storlien järnvägsstation
+NSR:StopPlace:59348,SSR:StopPlace:362591,SSR:StopPlace:362591,Borås Centralstation
+NSR:StopPlace:59349,SSR:StopPlace:325140,SSR:StopPlace:325140,Jönköping Centralstation
+NSR:StopPlace:59375,SSR:StopPlace:359926,SSR:StopPlace:359926,Jörn Station
+NSR:StopPlace:59392,SSR:StopPlace:326804,SSR:StopPlace:326804,Västerås Centralstation
+NSR:StopPlace:59393,SSR:StopPlace:326804,SSR:StopPlace:326804,Västerås Centralstation
+NSR:StopPlace:59403,SSR:StopPlace:328271,NSR:StopPlace:59403,Søsterbekk stasjon
+NSR:StopPlace:59447,SSR:StopPlace:336829,NSR:StopPlace:59447,Meråker sentrum
+NSR:StopPlace:598,SSR:StopPlace:350467,SSR:StopPlace:350467,Kristinehamn resecentrum
+NSR:StopPlace:59933,SSR:StopPlace:315859,SSR:StopPlace:315859,Kabinbanan
+NSR:StopPlace:59948,SSR:StopPlace:310549,SSR:StopPlace:310549,Storlien Konsum
+NSR:StopPlace:60069,SSR:StopPlace:341676,SSR:StopPlace:341676,Öxnered station
+NSR:StopPlace:60131,SSR:StopPlace:343487,SSR:StopPlace:343487,Ed station
+NSR:StopPlace:60132,SSR:StopPlace:346803,SSR:StopPlace:346803,Kil resecentrum
+NSR:StopPlace:60168,SSR:StopPlace:325206,SSR:StopPlace:325206,Arboga E18 Dinners
+NSR:StopPlace:60169,SSR:StopPlace:313729,SSR:StopPlace:313729,Landvetter flygplats
+NSR:StopPlace:60170,SSR:StopPlace:306515,SSR:StopPlace:306515,Vadstena brandstation
+NSR:StopPlace:60171,SSR:StopPlace:311749,SSR:StopPlace:311749,Motala Central old
+NSR:StopPlace:60172,SSR:StopPlace:308146,SSR:StopPlace:308146,Linköping Fjärrbussterminal
+NSR:StopPlace:60173,SSR:StopPlace:307427,SSR:StopPlace:307427,Norrköping Centralstation
+NSR:StopPlace:60174,SSR:StopPlace:346645,SSR:StopPlace:346645,Nyköping Bussterminal
+NSR:StopPlace:60177,SSR:StopPlace:342284,SSR:StopPlace:342284,Mjölby resecentrum
+NSR:StopPlace:60250,SSR:StopPlace:349294,SSR:StopPlace:349294,Grums resecentrum
+NSR:StopPlace:60330,SSR:StopPlace:360653,SSR:StopPlace:360653,Gothenburg Landvetter Airport
+NSR:StopPlace:60331,SSR:StopPlace:313729,SSR:StopPlace:313729,Landvetter flygplats
+NSR:StopPlace:60365,SSR:StopPlace:361361,SSR:StopPlace:361361,Kinna station
+NSR:StopPlace:60366,SSR:StopPlace:325718,SSR:StopPlace:325718,Ulricehamn busstation
+NSR:StopPlace:60367,SSR:StopPlace:336173,SSR:StopPlace:336173,Lidköpings resecentrum
+NSR:StopPlace:60368,SSR:StopPlace:320151,SSR:StopPlace:320151,Skara busstation
+NSR:StopPlace:60369,SSR:StopPlace:341868,SSR:StopPlace:341868,Sommarland
+NSR:StopPlace:60370,SSR:StopPlace:308055,SSR:StopPlace:308055,Skövde Centralstation
+NSR:StopPlace:60371,SSR:StopPlace:318403,SSR:StopPlace:318403,Falköping resecentrum
+NSR:StopPlace:60372,SSR:StopPlace:344110,SSR:StopPlace:344110,Karleby väg 26
+NSR:StopPlace:60373,SSR:StopPlace:351019,SSR:StopPlace:351019,Mariestad Busstation
+NSR:StopPlace:60374,SSR:StopPlace:340849,SSR:StopPlace:340849,Hasslerör
+NSR:StopPlace:60375,SSR:StopPlace:351597,SSR:StopPlace:351597,Sjötorp väg 26
+NSR:StopPlace:60376,SSR:StopPlace:310694,SSR:StopPlace:310694,Otterbäcken väg 26
+NSR:StopPlace:60377,SSR:StopPlace:322833,SSR:StopPlace:322833,Gullspång Mariestadsvägen
+NSR:StopPlace:60378,SSR:StopPlace:354326,SSR:StopPlace:354326,Växjö station
+NSR:StopPlace:60379,SSR:StopPlace:351883,SSR:StopPlace:351883,Växjö Linnéuniversitetet
+NSR:StopPlace:60380,SSR:StopPlace:307106,SSR:StopPlace:307106,Eke terminal
+NSR:StopPlace:60382,SSR:StopPlace:331809,SSR:StopPlace:331809,"Industrigatan, Norrhult"
+NSR:StopPlace:60383,SSR:StopPlace:315346,SSR:StopPlace:315346,Korsberga ICA
+NSR:StopPlace:60384,SSR:StopPlace:324059,SSR:StopPlace:324059,Vetlanda Resecentrum
+NSR:StopPlace:60385,SSR:StopPlace:345618,SSR:StopPlace:345618,Ekenässjön Skolgatan
+NSR:StopPlace:60386,SSR:StopPlace:323757,SSR:StopPlace:323757,Eksjö Resecentrum
+NSR:StopPlace:60387,SSR:StopPlace:334355,SSR:StopPlace:334355,Nässjö Resecentrum
+NSR:StopPlace:60388,SSR:StopPlace:315288,SSR:StopPlace:315288,Marbäck kyrka
+NSR:StopPlace:60389,SSR:StopPlace:314069,SSR:StopPlace:314069,Tranås station
+NSR:StopPlace:60390,SSR:StopPlace:351113,SSR:StopPlace:351113,Älvkullevägen
+NSR:StopPlace:60391,SSR:StopPlace:333970,SSR:StopPlace:333970,Södertälje syd
+NSR:StopPlace:60392,SSR:StopPlace:333970,SSR:StopPlace:333970,Södertälje syd
+NSR:StopPlace:60393,SSR:StopPlace:351961,SSR:StopPlace:351961,Södertälje Scandic Hotel
+NSR:StopPlace:60395,SSR:StopPlace:306089,SSR:StopPlace:306089,Läggesta jvstn
+NSR:StopPlace:60396,SSR:StopPlace:352646,SSR:StopPlace:352646,"Strängnäs, Biskopskvarn E20"
+NSR:StopPlace:60397,SSR:StopPlace:340856,SSR:StopPlace:340856,Eskilstuna Centralstation
+NSR:StopPlace:60398,SSR:StopPlace:335771,SSR:StopPlace:335771,Årbyskolan
+NSR:StopPlace:60399,SSR:StopPlace:328400,SSR:StopPlace:328400,Kungsör järnvägsstation
+NSR:StopPlace:604,SSR:StopPlace:351229,SSR:StopPlace:351229,Krokom järnvägsstation
+NSR:StopPlace:60401,SSR:StopPlace:339273,SSR:StopPlace:339273,Söderbärke station
+NSR:StopPlace:60402,SSR:StopPlace:318663,SSR:StopPlace:318663,Smedjebacken resecentrum
+NSR:StopPlace:60403,SSR:StopPlace:361334,SSR:StopPlace:361334,Ludvika resecentrum
+NSR:StopPlace:60404,SSR:StopPlace:310248,SSR:StopPlace:310248,Landskyrkan Askersund
+NSR:StopPlace:60406,SSR:StopPlace:351425,SSR:StopPlace:351425,Igelbäcken
+NSR:StopPlace:60407,SSR:StopPlace:352591,SSR:StopPlace:352591,Sörhamn
+NSR:StopPlace:60408,SSR:StopPlace:352391,SSR:StopPlace:352391,Granvik
+NSR:StopPlace:60409,SSR:StopPlace:314259,SSR:StopPlace:314259,Svanvik
+NSR:StopPlace:60410,SSR:StopPlace:356056,SSR:StopPlace:356056,Karlsborg busstation
+NSR:StopPlace:60411,SSR:StopPlace:315495,SSR:StopPlace:315495,Mölltorp väg 49
+NSR:StopPlace:60412,SSR:StopPlace:358371,SSR:StopPlace:358371,Fagersanna väg 49
+NSR:StopPlace:60413,SSR:StopPlace:366889,SSR:StopPlace:366889,Tibro busstation
+NSR:StopPlace:60414,SSR:StopPlace:311514,SSR:StopPlace:311514,Mullsjö Bosebyleden
+NSR:StopPlace:60415,SSR:StopPlace:351748,SSR:StopPlace:351748,Habo station
+NSR:StopPlace:60416,SSR:StopPlace:359807,SSR:StopPlace:359807,Attarpsvägen
+NSR:StopPlace:60417,SSR:StopPlace:347901,SSR:StopPlace:347901,Elmia
+NSR:StopPlace:606,SSR:StopPlace:351174,SSR:StopPlace:351174,Krokom järnvägsstation
+NSR:StopPlace:60640,SSR:StopPlace:327703,NSR:StopPlace:60640,Heimdal stasjon
+NSR:StopPlace:60944,SSR:StopPlace:327000,NSR:StopPlace:60944,Ski stasjon
+NSR:StopPlace:60966,SSR:StopPlace:352955,SSR:StopPlace:352955,Vindeln Resecentrum
+NSR:StopPlace:60967,SSR:StopPlace:347504,SSR:StopPlace:347504,Umeå Östra
+NSR:StopPlace:60968,SSR:StopPlace:348054,SSR:StopPlace:348054,Nordmaling Resecentrum
+NSR:StopPlace:61189,SSR:StopPlace:345197,SSR:StopPlace:345197,Torp köpcentrum
+NSR:StopPlace:61302,SSR:StopPlace:352526,SSR:StopPlace:352526,Östersund Västra Station
+NSR:StopPlace:61303,SSR:StopPlace:366974,SSR:StopPlace:366974,Högboda station
+NSR:StopPlace:61304,SSR:StopPlace:366991,SSR:StopPlace:366991,Fagerås resecentrum
+NSR:StopPlace:61305,SSR:StopPlace:307054,SSR:StopPlace:307054,Degerfors jvstn
+NSR:StopPlace:61312,SSR:StopPlace:331983,SSR:StopPlace:331983,Duved
+NSR:StopPlace:61335,SSR:StopPlace:351229,SSR:StopPlace:351229,Krokom järnvägsstation
+NSR:StopPlace:61336,SSR:StopPlace:327225,SSR:StopPlace:327225,Trollhättan resecentrum
+NSR:StopPlace:61344,SSR:StopPlace:319019,SSR:StopPlace:319019,Enafors järnvägsstation
+NSR:StopPlace:61345,SSR:StopPlace:335144,SSR:StopPlace:335144,Undersåker järnvägsstation
+NSR:StopPlace:61367,SSR:StopPlace:331937,SSR:StopPlace:331937,Järpen järnvägsstation
+NSR:StopPlace:61368,SSR:StopPlace:326913,SSR:StopPlace:326913,Välsviken station
+NSR:StopPlace:61372,SSR:StopPlace:331572,SSR:StopPlace:331572,Östersund Centralstation
+NSR:StopPlace:61374,SSR:StopPlace:313458,SSR:StopPlace:313458,Ånn järnvägsstation
+NSR:StopPlace:61375,SSR:StopPlace:329989,SSR:StopPlace:329989,Åre Resecentrum
+NSR:StopPlace:615,SSR:StopPlace:315762,SSR:StopPlace:315762,Charlottenberg resecentrum
+NSR:StopPlace:61818,SSR:StopPlace:366815,SSR:StopPlace:366815,Ottebol station
+NSR:StopPlace:61819,SSR:StopPlace:333989,SSR:StopPlace:333989,Lene station
+NSR:StopPlace:61820,SSR:StopPlace:333989,SSR:StopPlace:333989,Lene station
+NSR:StopPlace:61821,SSR:StopPlace:333989,SSR:StopPlace:333989,Lene station
+NSR:StopPlace:61822,SSR:StopPlace:366810,SSR:StopPlace:366810,Ottebol station
+NSR:StopPlace:61823,SSR:StopPlace:366810,SSR:StopPlace:366810,Ottebol station
+NSR:StopPlace:61837,SSR:StopPlace:333131,SSR:StopPlace:333131,Kiruna malmbangård
+NSR:StopPlace:61838,SSR:StopPlace:333131,SSR:StopPlace:333131,Kiruna malmbangård
+NSR:StopPlace:61839,SSR:StopPlace:356375,SSR:StopPlace:356375,Resecentrum Gällivare
+NSR:StopPlace:61840,SSR:StopPlace:356375,SSR:StopPlace:356375,Resecentrum Gällivare
+NSR:StopPlace:61841,SSR:StopPlace:330208,SSR:StopPlace:330208,Boden central
+NSR:StopPlace:61842,SSR:StopPlace:330118,SSR:StopPlace:330118,Boden central
+NSR:StopPlace:61843,SSR:StopPlace:319625,SSR:StopPlace:319625,Umeå Busstation
+NSR:StopPlace:61845,SSR:StopPlace:343966,SSR:StopPlace:343966,Hudiksvalls station
+NSR:StopPlace:61846,SSR:StopPlace:343966,SSR:StopPlace:343966,Hudiksvalls station
+NSR:StopPlace:61847,SSR:StopPlace:337292,SSR:StopPlace:337292,Söderhamn resecentrum
+NSR:StopPlace:61848,SSR:StopPlace:337292,SSR:StopPlace:337292,Söderhamn resecentrum
+NSR:StopPlace:61849,SSR:StopPlace:347720,SSR:StopPlace:347720,Gävle Centralstation
+NSR:StopPlace:61850,SSR:StopPlace:347773,SSR:StopPlace:347773,Gävle Centralstation
+NSR:StopPlace:61890,SSR:StopPlace:367666,SSR:StopPlace:367666,Väse station
+NSR:StopPlace:61891,SSR:StopPlace:360601,SSR:StopPlace:360601,Väse station
+NSR:StopPlace:61900,SSR:StopPlace:327982,NSR:StopPlace:61900,Narvik stasjon
+NSR:StopPlace:62018,SSR:StopPlace:326361,NSR:StopPlace:62018,Oslo bussterminal
+NSR:StopPlace:62018,SSR:StopPlace:328383,NSR:StopPlace:62018,Oslo bussterminal
+NSR:StopPlace:62060,SSR:StopPlace:319608,SSR:StopPlace:319608,Tanum Shoppingcenter
+NSR:StopPlace:62211,SSR:StopPlace:316551,SSR:StopPlace:316551,Kungälv resecentrum
+NSR:StopPlace:62287,SSR:StopPlace:363819,SSR:StopPlace:363819,Åmotfors station
+NSR:StopPlace:62288,SSR:StopPlace:366964,SSR:StopPlace:366964,Edane station
+NSR:StopPlace:623,SSR:StopPlace:320238,SSR:StopPlace:320238,Karlstad Centralstation
+NSR:StopPlace:62301,SSR:StopPlace:346204,SSR:StopPlace:346204,Åkareplatsen
+NSR:StopPlace:62305,SSR:StopPlace:333208,SSR:StopPlace:333208,Katterjåkk
+NSR:StopPlace:62306,SSR:StopPlace:333208,SSR:StopPlace:333208,Katterjåkk
+NSR:StopPlace:626,SSR:StopPlace:320238,SSR:StopPlace:320238,Karlstad Centralstation
+NSR:StopPlace:62732,SSR:StopPlace:324138,SSR:StopPlace:324138,Helsingborg Hamntorget
+NSR:StopPlace:62776,SSR:StopPlace:340971,SSR:StopPlace:340971,Eskilstuna Centralstation
+NSR:StopPlace:62829,SSR:StopPlace:333117,SSR:StopPlace:333117,Kungsplan
+NSR:StopPlace:62830,SSR:StopPlace:357303,SSR:StopPlace:357303,Verkö färjeterminalen
+NSR:StopPlace:62837,SSR:StopPlace:316342,SSR:StopPlace:316342,ICA Kvantum
+NSR:StopPlace:63027,SSR:StopPlace:320922,SSR:StopPlace:320922,Enköping station (Enköping)
+NSR:StopPlace:63028,SSR:StopPlace:325887,SSR:StopPlace:325887,Bålsta station (SL-pendeln) (Håbo)
+NSR:StopPlace:63029,SSR:StopPlace:357193,SSR:StopPlace:357193,Arboga Resecentrum
+NSR:StopPlace:63030,SSR:StopPlace:340468,SSR:StopPlace:340468,Köping Jvstn
+NSR:StopPlace:63097,SSR:StopPlace:328594,SSR:StopPlace:328594,Töcksfors busstation
+NSR:StopPlace:63107,SSR:StopPlace:323146,SSR:StopPlace:323146,Bollnäs resecentrum
+NSR:StopPlace:63108,SSR:StopPlace:332481,SSR:StopPlace:332481,Fjällåsen
+NSR:StopPlace:63109,SSR:StopPlace:346010,SSR:StopPlace:346010,Ljusdals resecentrum
+NSR:StopPlace:63110,SSR:StopPlace:347358,SSR:StopPlace:347358,Mellansel jvstn
+NSR:StopPlace:63177,SSR:StopPlace:348671,SSR:StopPlace:348671,Malmö Hyllie
+NSR:StopPlace:63178,SSR:StopPlace:348928,SSR:StopPlace:348928,Malmö Triangeln
+NSR:StopPlace:63179,SSR:StopPlace:352842,SSR:StopPlace:352842,Burlöv station
+NSR:StopPlace:63180,SSR:StopPlace:330865,SSR:StopPlace:330865,Lund Centralstation
+NSR:StopPlace:63181,SSR:StopPlace:330865,SSR:StopPlace:330865,Lund Centralstation
+NSR:StopPlace:63182,SSR:StopPlace:353989,SSR:StopPlace:353989,Kävlinge station
+NSR:StopPlace:63183,SSR:StopPlace:344538,SSR:StopPlace:344538,Landskrona station
+NSR:StopPlace:63184,SSR:StopPlace:319764,SSR:StopPlace:319764,Ramlösa station
+NSR:StopPlace:63185,SSR:StopPlace:315055,SSR:StopPlace:315055,Helsingborg Centralstation
+NSR:StopPlace:63186,SSR:StopPlace:319241,SSR:StopPlace:319241,Ängelholm station
+NSR:StopPlace:63187,SSR:StopPlace:349972,SSR:StopPlace:349972,Båstad station
+NSR:StopPlace:63188,SSR:StopPlace:312314,SSR:StopPlace:312314,Laholm Station
+NSR:StopPlace:63189,SSR:StopPlace:322757,SSR:StopPlace:322757,Halmstad Centralstation
+NSR:StopPlace:63190,SSR:StopPlace:347299,SSR:StopPlace:347299,Falkenberg Station
+NSR:StopPlace:63191,SSR:StopPlace:314267,SSR:StopPlace:314267,Varberg Station
+NSR:StopPlace:63192,SSR:StopPlace:350106,SSR:StopPlace:350106,Åsa station
+NSR:StopPlace:63193,SSR:StopPlace:339055,SSR:StopPlace:339055,Kungsbacka station
+NSR:StopPlace:63194,SSR:StopPlace:364590,SSR:StopPlace:364590,Mölndal station
+NSR:StopPlace:63196,SSR:StopPlace:329542,SSR:StopPlace:329542,Abisko Turist E10
+NSR:StopPlace:63197,SSR:StopPlace:329542,SSR:StopPlace:329542,Abisko Turist E10
+NSR:StopPlace:63198,SSR:StopPlace:351373,SSR:StopPlace:351373,Riksgränsen station
+NSR:StopPlace:63199,SSR:StopPlace:351373,SSR:StopPlace:351373,Riksgränsen station
+NSR:StopPlace:63220,SSR:StopPlace:315055,SSR:StopPlace:315055,Helsingborg Centralstation
+NSR:StopPlace:63309,SSR:StopPlace:316054,SSR:StopPlace:316054,Söderköpings resecentrum
+NSR:StopPlace:63310,SSR:StopPlace:309109,SSR:StopPlace:309109,Gamleby Flisvägen
+NSR:StopPlace:63311,SSR:StopPlace:323338,SSR:StopPlace:323338,Västervik Resecentrum
+NSR:StopPlace:63312,SSR:StopPlace:362377,SSR:StopPlace:362377,Misterhult E22
+NSR:StopPlace:63313,SSR:StopPlace:348264,SSR:StopPlace:348264,Oskarshamn station
+NSR:StopPlace:63314,SSR:StopPlace:360460,SSR:StopPlace:360460,Mönsterås norra
+NSR:StopPlace:63315,SSR:StopPlace:310240,SSR:StopPlace:310240,Kalmar Centralstation
+NSR:StopPlace:63351,SSR:StopPlace:320681,SSR:StopPlace:320681,Arbrå station
+NSR:StopPlace:63352,SSR:StopPlace:320727,SSR:StopPlace:320727,Arbrå station
+NSR:StopPlace:63353,SSR:StopPlace:320681,SSR:StopPlace:320681,Arbrå station
+NSR:StopPlace:63354,SSR:StopPlace:357176,SSR:StopPlace:357176,Björkliden Stationshuset
+NSR:StopPlace:63355,SSR:StopPlace:357176,SSR:StopPlace:357176,Björkliden Stationshuset
+NSR:StopPlace:63356,SSR:StopPlace:319159,SSR:StopPlace:319159,Gnarp station
+NSR:StopPlace:63357,SSR:StopPlace:319207,SSR:StopPlace:319207,Gnarp station
+NSR:StopPlace:63358,SSR:StopPlace:319207,SSR:StopPlace:319207,Gnarp station
+NSR:StopPlace:63359,SSR:StopPlace:349688,SSR:StopPlace:349688,Hällnäs Station
+NSR:StopPlace:63360,SSR:StopPlace:349637,SSR:StopPlace:349637,Hällnäs Station
+NSR:StopPlace:63361,SSR:StopPlace:349688,SSR:StopPlace:349688,Hällnäs Station
+NSR:StopPlace:63362,SSR:StopPlace:322641,SSR:StopPlace:322641,Holmsveden station
+NSR:StopPlace:63363,SSR:StopPlace:322515,SSR:StopPlace:322515,Holmsveden station
+NSR:StopPlace:63364,SSR:StopPlace:322641,SSR:StopPlace:322641,Holmsveden station
+NSR:StopPlace:63365,SSR:StopPlace:345602,SSR:StopPlace:345602,Iggesund station
+NSR:StopPlace:63366,SSR:StopPlace:345543,SSR:StopPlace:345543,Iggesund station
+NSR:StopPlace:63367,SSR:StopPlace:345543,SSR:StopPlace:345543,Iggesund station
+NSR:StopPlace:63368,SSR:StopPlace:335999,SSR:StopPlace:335999,Järvsö station
+NSR:StopPlace:63369,SSR:StopPlace:335916,SSR:StopPlace:335916,Järvsö station
+NSR:StopPlace:63370,SSR:StopPlace:335999,SSR:StopPlace:335999,Järvsö station
+NSR:StopPlace:63371,SSR:StopPlace:366640,SSR:StopPlace:366640,Kilafors station
+NSR:StopPlace:63372,SSR:StopPlace:366602,SSR:StopPlace:366602,Kilafors station
+NSR:StopPlace:63373,SSR:StopPlace:366640,SSR:StopPlace:366640,Kilafors station
+NSR:StopPlace:63377,SSR:StopPlace:359194,SSR:StopPlace:359194,Ockelbo station
+NSR:StopPlace:63378,SSR:StopPlace:359194,SSR:StopPlace:359194,Ockelbo station
+NSR:StopPlace:63379,SSR:StopPlace:359194,SSR:StopPlace:359194,Ockelbo station
+NSR:StopPlace:63380,SSR:StopPlace:346461,SSR:StopPlace:346461,Örnsköldsvik ReseC
+NSR:StopPlace:63381,SSR:StopPlace:346259,SSR:StopPlace:346259,Örnsköldsvik ReseC
+NSR:StopPlace:63382,SSR:StopPlace:333985,SSR:StopPlace:333985,Örnsköldsvik RC Norra
+NSR:StopPlace:63383,SSR:StopPlace:333985,SSR:StopPlace:333985,Örnsköldsvik RC Norra
+NSR:StopPlace:63384,SSR:StopPlace:353264,SSR:StopPlace:353264,Timrå jvg
+NSR:StopPlace:63385,SSR:StopPlace:353178,SSR:StopPlace:353178,Timrå jvg
+NSR:StopPlace:63386,SSR:StopPlace:353178,SSR:StopPlace:353178,Timrå jvg
+NSR:StopPlace:63387,SSR:StopPlace:333985,SSR:StopPlace:333985,Örnsköldsvik RC Norra
+NSR:StopPlace:63388,SSR:StopPlace:335630,SSR:StopPlace:335630,Tvärålund
+NSR:StopPlace:63389,SSR:StopPlace:335720,SSR:StopPlace:335720,Tvärålund
+NSR:StopPlace:63390,SSR:StopPlace:335630,SSR:StopPlace:335630,Tvärålund
+NSR:StopPlace:63391,SSR:StopPlace:336187,SSR:StopPlace:336187,Vallsta station
+NSR:StopPlace:63392,SSR:StopPlace:336103,SSR:StopPlace:336103,Vallsta station
+NSR:StopPlace:63393,SSR:StopPlace:336103,SSR:StopPlace:336103,Vallsta station
+NSR:StopPlace:63394,SSR:StopPlace:347184,SSR:StopPlace:347184,Vassijaure station
+NSR:StopPlace:63395,SSR:StopPlace:347184,SSR:StopPlace:347184,Vassijaure station
+NSR:StopPlace:634,SSR:StopPlace:307054,SSR:StopPlace:307054,Degerfors jvstn
+NSR:StopPlace:635,SSR:StopPlace:326917,NSR:StopPlace:635,Kongsvinger stasjon
+NSR:StopPlace:63598,SSR:StopPlace:343705,SSR:StopPlace:343705,Malmö Svågertorp
+NSR:StopPlace:63599,SSR:StopPlace:333364,SSR:StopPlace:333364,Örebro Centralstation
+NSR:StopPlace:63612,SSR:StopPlace:327745,SSR:StopPlace:327745,Ånge bstn
+NSR:StopPlace:63613,SSR:StopPlace:337752,SSR:StopPlace:337752,Älvsbyn Resecentrum
+NSR:StopPlace:63614,SSR:StopPlace:312562,SSR:StopPlace:312562,Bräcke järnvägsstation
+NSR:StopPlace:63615,SSR:StopPlace:310282,SSR:StopPlace:310282,Brunflo järnvägsstation
+NSR:StopPlace:63616,SSR:StopPlace:310345,SSR:StopPlace:310345,Brunflo järnvägsstation
+NSR:StopPlace:63617,SSR:StopPlace:312562,SSR:StopPlace:312562,Bräcke järnvägsstation
+NSR:StopPlace:63618,SSR:StopPlace:337752,SSR:StopPlace:337752,Älvsbyn Resecentrum
+NSR:StopPlace:63619,SSR:StopPlace:359730,SSR:StopPlace:359730,Bastuträsk Station
+NSR:StopPlace:63620,SSR:StopPlace:359730,SSR:StopPlace:359730,Bastuträsk Station
+NSR:StopPlace:63621,SSR:StopPlace:313925,SSR:StopPlace:313925,Erikslund Östra
+NSR:StopPlace:63622,SSR:StopPlace:313925,SSR:StopPlace:313925,Erikslund Östra
+NSR:StopPlace:63623,SSR:StopPlace:366904,SSR:StopPlace:366904,Fränsta jvg
+NSR:StopPlace:63624,SSR:StopPlace:366904,SSR:StopPlace:366904,Fränsta jvg
+NSR:StopPlace:63625,SSR:StopPlace:365551,SSR:StopPlace:365551,Gällö järnvägsstation
+NSR:StopPlace:63626,SSR:StopPlace:365551,SSR:StopPlace:365551,Gällö järnvägsstation
+NSR:StopPlace:63627,SSR:StopPlace:347767,SSR:StopPlace:347767,Hörnefors Resecentrum
+NSR:StopPlace:63628,SSR:StopPlace:347816,SSR:StopPlace:347816,Hörnefors Resecentrum
+NSR:StopPlace:63629,SSR:StopPlace:347816,SSR:StopPlace:347816,Hörnefors Resecentrum
+NSR:StopPlace:63630,SSR:StopPlace:366885,SSR:StopPlace:366885,Haparanda Jvstn
+NSR:StopPlace:63633,SSR:StopPlace:366880,SSR:StopPlace:366880,Haparanda Jvstn
+NSR:StopPlace:63634,SSR:StopPlace:366880,SSR:StopPlace:366880,Haparanda Jvstn
+NSR:StopPlace:63635,SSR:StopPlace:355181,SSR:StopPlace:355181,Härnösand Central
+NSR:StopPlace:63636,SSR:StopPlace:355540,SSR:StopPlace:355540,Härnösand Central
+NSR:StopPlace:63637,SSR:StopPlace:348304,SSR:StopPlace:348304,Husum ReseC
+NSR:StopPlace:63638,SSR:StopPlace:348199,SSR:StopPlace:348199,Husum ReseC
+NSR:StopPlace:63639,SSR:StopPlace:348199,SSR:StopPlace:348199,Husum ReseC
+NSR:StopPlace:63648,SSR:StopPlace:352549,SSR:StopPlace:352549,Kalix Station
+NSR:StopPlace:63649,SSR:StopPlace:352488,SSR:StopPlace:352488,Kalix Station
+NSR:StopPlace:63650,SSR:StopPlace:352488,SSR:StopPlace:352488,Kalix Station
+NSR:StopPlace:63651,SSR:StopPlace:350040,SSR:StopPlace:350040,Kramfors ReseC
+NSR:StopPlace:63652,SSR:StopPlace:333390,SSR:StopPlace:333390,Kaitum
+NSR:StopPlace:63653,SSR:StopPlace:365783,SSR:StopPlace:365783,Ljungaverk jvg
+NSR:StopPlace:63654,SSR:StopPlace:365783,SSR:StopPlace:365783,Ljungaverk jvg
+NSR:StopPlace:63655,SSR:StopPlace:365754,SSR:StopPlace:365754,Ljungaverk jvg
+NSR:StopPlace:63656,SSR:StopPlace:337064,SSR:StopPlace:337064,Mörsil järnvägsstation
+NSR:StopPlace:63657,SSR:StopPlace:336999,SSR:StopPlace:336999,Mörsil järnvägsstation
+NSR:StopPlace:63658,SSR:StopPlace:358035,SSR:StopPlace:358035,Murjek Järnvägsstation
+NSR:StopPlace:63659,SSR:StopPlace:358035,SSR:StopPlace:358035,Murjek Järnvägsstation
+NSR:StopPlace:63660,SSR:StopPlace:308663,SSR:StopPlace:308663,Nälden
+NSR:StopPlace:63661,SSR:StopPlace:308663,SSR:StopPlace:308663,Nälden
+NSR:StopPlace:63662,SSR:StopPlace:308663,SSR:StopPlace:308663,Nälden
+NSR:StopPlace:63663,SSR:StopPlace:348054,SSR:StopPlace:348054,Nordmaling Resecentrum
+NSR:StopPlace:63664,SSR:StopPlace:357467,SSR:StopPlace:357467,Nattavaara Station
+NSR:StopPlace:63665,SSR:StopPlace:357548,SSR:StopPlace:357548,Nattavaara Station
+NSR:StopPlace:63666,SSR:StopPlace:350134,SSR:StopPlace:350134,Järnvägen
+NSR:StopPlace:63667,SSR:StopPlace:335537,SSR:StopPlace:335537,Luleå Centralstation
+NSR:StopPlace:63668,SSR:StopPlace:325021,SSR:StopPlace:325021,Pilgrimstad järnvägsstation
+NSR:StopPlace:63669,SSR:StopPlace:325085,SSR:StopPlace:325085,Pilgrimstad järnvägsstation
+NSR:StopPlace:63670,SSR:StopPlace:334452,SSR:StopPlace:334452,Sjisjka
+NSR:StopPlace:63671,SSR:StopPlace:366914,SSR:StopPlace:366914,Stöde jvg
+NSR:StopPlace:63672,SSR:StopPlace:366913,SSR:StopPlace:366913,Stöde jvg
+NSR:StopPlace:63673,SSR:StopPlace:349799,SSR:StopPlace:349799,Stavre
+NSR:StopPlace:63674,SSR:StopPlace:349799,SSR:StopPlace:349799,Stavre
+NSR:StopPlace:63675,SSR:StopPlace:332641,SSR:StopPlace:332641,Sundsvall Centralstation
+NSR:StopPlace:63676,SSR:StopPlace:332551,SSR:StopPlace:332551,Sundsvall Centralstation
+NSR:StopPlace:63677,SSR:StopPlace:330050,SSR:StopPlace:330050,Sundsvalls västra jvstn
+NSR:StopPlace:63678,SSR:StopPlace:330127,SSR:StopPlace:330127,Sundsvalls västra jvstn
+NSR:StopPlace:63679,SSR:StopPlace:330053,SSR:StopPlace:330053,Torpshammar
+NSR:StopPlace:63680,SSR:StopPlace:330053,SSR:StopPlace:330053,Torpshammar
+NSR:StopPlace:63682,SSR:StopPlace:349097,SSR:StopPlace:349097,Höga Kusten Flygplats
+NSR:StopPlace:63683,SSR:StopPlace:349058,SSR:StopPlace:349058,Höga Kusten Flygplats
+NSR:StopPlace:63684,SSR:StopPlace:349058,SSR:StopPlace:349058,Höga Kusten Flygplats
+NSR:StopPlace:63685,SSR:StopPlace:335425,SSR:StopPlace:335425,Vännäsby
+NSR:StopPlace:63686,SSR:StopPlace:335504,SSR:StopPlace:335504,Vännäsby
+NSR:StopPlace:63687,SSR:StopPlace:335504,SSR:StopPlace:335504,Vännäsby
+NSR:StopPlace:63688,SSR:StopPlace:305048,SSR:StopPlace:305048,Sunderby Sjukhus LTN
+NSR:StopPlace:63689,SSR:StopPlace:305048,SSR:StopPlace:305048,Sunderby Sjukhus LTN
+NSR:StopPlace:63690,SSR:StopPlace:352890,SSR:StopPlace:352890,Vindeln Resecentrum
+NSR:StopPlace:63691,SSR:StopPlace:352955,SSR:StopPlace:352955,Vindeln Resecentrum
+NSR:StopPlace:63692,SSR:StopPlace:342829,SSR:StopPlace:342829,Vännäs Resecentrum
+NSR:StopPlace:63693,SSR:StopPlace:342893,SSR:StopPlace:342893,Vännäs Resecentrum
+NSR:StopPlace:63694,SSR:StopPlace:347451,SSR:StopPlace:347451,Umeå Östra
+NSR:StopPlace:63695,SSR:StopPlace:347504,SSR:StopPlace:347504,Umeå Östra
+NSR:StopPlace:63698,SSR:StopPlace:357058,SSR:StopPlace:357058,Arboga Resecentrum
+NSR:StopPlace:63699,SSR:StopPlace:357193,SSR:StopPlace:357193,Arboga Resecentrum
+NSR:StopPlace:637,SSR:StopPlace:332364,SSR:StopPlace:332364,Degerfors jvstn
+NSR:StopPlace:63700,SSR:StopPlace:350178,SSR:StopPlace:350178,Bålsta station (Håbo)
+NSR:StopPlace:63701,SSR:StopPlace:350178,SSR:StopPlace:350178,Bålsta station (Håbo)
+NSR:StopPlace:63702,SSR:StopPlace:322847,SSR:StopPlace:322847,Bollnäs resecentrum
+NSR:StopPlace:63703,SSR:StopPlace:323146,SSR:StopPlace:323146,Bollnäs resecentrum
+NSR:StopPlace:63704,SSR:StopPlace:320693,SSR:StopPlace:320693,Enköping station (Enköping)
+NSR:StopPlace:63705,SSR:StopPlace:320922,SSR:StopPlace:320922,Enköping station (Enköping)
+NSR:StopPlace:63709,SSR:StopPlace:340179,SSR:StopPlace:340179,Köping Jvstn
+NSR:StopPlace:63710,SSR:StopPlace:340468,SSR:StopPlace:340468,Köping Jvstn
+NSR:StopPlace:63711,SSR:StopPlace:362300,SSR:StopPlace:362300,Kumla resecentrum
+NSR:StopPlace:63712,SSR:StopPlace:329121,SSR:StopPlace:329121,Kumla jvstn
+NSR:StopPlace:63714,SSR:StopPlace:345905,SSR:StopPlace:345905,Ljusdals resecentrum
+NSR:StopPlace:63715,SSR:StopPlace:345905,SSR:StopPlace:345905,Ljusdals resecentrum
+NSR:StopPlace:63716,SSR:StopPlace:347189,SSR:StopPlace:347189,Mellansel jvstn
+NSR:StopPlace:63717,SSR:StopPlace:347189,SSR:StopPlace:347189,Mellansel jvstn
+NSR:StopPlace:63718,SSR:StopPlace:364977,SSR:StopPlace:364977,Södra station
+NSR:StopPlace:63719,SSR:StopPlace:306500,SSR:StopPlace:306500,Uppsala Centralstation
+NSR:StopPlace:63720,SSR:StopPlace:306764,SSR:StopPlace:306764,Uppsala Centralstation
+NSR:StopPlace:63731,SSR:StopPlace:307657,SSR:StopPlace:307657,Kungsbacka Hede station
+NSR:StopPlace:63792,SSR:StopPlace:336321,SSR:StopPlace:336321,Mölndals bro
+NSR:StopPlace:63793,SSR:StopPlace:307532,SSR:StopPlace:307532,Kungsbacka Hede station
+NSR:StopPlace:63794,SSR:StopPlace:307532,SSR:StopPlace:307532,Kungsbacka Hede station
+NSR:StopPlace:63795,SSR:StopPlace:338976,SSR:StopPlace:338976,Kungsbacka station
+NSR:StopPlace:63796,SSR:StopPlace:338976,SSR:StopPlace:338976,Kungsbacka station
+NSR:StopPlace:63797,SSR:StopPlace:313557,SSR:StopPlace:313557,Falkenberg station
+NSR:StopPlace:63798,SSR:StopPlace:313626,SSR:StopPlace:313626,Falkenberg station
+NSR:StopPlace:63799,SSR:StopPlace:312213,SSR:StopPlace:312213,Laholm Station
+NSR:StopPlace:63800,SSR:StopPlace:312213,SSR:StopPlace:312213,Laholm Station
+NSR:StopPlace:63801,SSR:StopPlace:349891,SSR:StopPlace:349891,Båstad station
+NSR:StopPlace:63802,SSR:StopPlace:349891,SSR:StopPlace:349891,Båstad station
+NSR:StopPlace:63803,SSR:StopPlace:319109,SSR:StopPlace:319109,Ängelholm station
+NSR:StopPlace:63804,SSR:StopPlace:319109,SSR:StopPlace:319109,Ängelholm station
+NSR:StopPlace:63805,SSR:StopPlace:344463,SSR:StopPlace:344463,Landskrona station
+NSR:StopPlace:63806,SSR:StopPlace:344538,SSR:StopPlace:344538,Landskrona station
+NSR:StopPlace:63807,SSR:StopPlace:330865,SSR:StopPlace:330865,Lund Centralstation
+NSR:StopPlace:63812,SSR:StopPlace:328452,SSR:StopPlace:328452,Varberg bussterminal
+NSR:StopPlace:63813,SSR:StopPlace:350054,SSR:StopPlace:350054,Åsa station
+NSR:StopPlace:63814,SSR:StopPlace:350054,SSR:StopPlace:350054,Åsa station
+NSR:StopPlace:63866,SSR:StopPlace:327739,SSR:StopPlace:327739,Korsvägen
+NSR:StopPlace:63872,SSR:StopPlace:334109,SSR:StopPlace:334109,Brunsberg station
+NSR:StopPlace:63873,SSR:StopPlace:334054,SSR:StopPlace:334054,Brunsberg station
+NSR:StopPlace:63874,SSR:StopPlace:334109,SSR:StopPlace:334109,Brunsberg station
+NSR:StopPlace:63963,SSR:StopPlace:315576,SSR:StopPlace:315576,Liseberg Station
+NSR:StopPlace:63974,SSR:StopPlace:322225,SSR:StopPlace:322225,Enköping Station norra (Enköping)
+NSR:StopPlace:640,SSR:StopPlace:326660,NSR:StopPlace:640,Sørumsand stasjon
+NSR:StopPlace:64060,SSR:StopPlace:352827,SSR:StopPlace:352827,Sunne väg 45 OKQ8
+NSR:StopPlace:64061,SSR:StopPlace:324920,SSR:StopPlace:324920,Vägsjöfors bensinstationen
+NSR:StopPlace:64062,SSR:StopPlace:342126,SSR:StopPlace:342126,"Värnäs bytespunkt, Stöllet"
+NSR:StopPlace:64063,SSR:StopPlace:352064,SSR:StopPlace:352064,Brålanda Rasta
+NSR:StopPlace:64064,SSR:StopPlace:352873,SSR:StopPlace:352873,Mellerud Brandt Bil
+NSR:StopPlace:64065,SSR:StopPlace:352759,SSR:StopPlace:352759,Åmål Dalhall
+NSR:StopPlace:64066,SSR:StopPlace:310067,SSR:StopPlace:310067,"Sporthälla, Säffle"
+NSR:StopPlace:64067,SSR:StopPlace:352970,SSR:StopPlace:352970,Malung Frendo
+NSR:StopPlace:64068,SSR:StopPlace:340276,SSR:StopPlace:340276,Kläppen
+NSR:StopPlace:64069,SSR:StopPlace:327552,SSR:StopPlace:327552,Transtrand Stinas kiosk
+NSR:StopPlace:64070,SSR:StopPlace:315807,SSR:StopPlace:315807,Sälen centrum
+NSR:StopPlace:64071,SSR:StopPlace:324538,SSR:StopPlace:324538,Lindvallen Snöcentret
+NSR:StopPlace:64072,SSR:StopPlace:367155,SSR:StopPlace:367155,Sälsätern
+NSR:StopPlace:64073,SSR:StopPlace:349241,SSR:StopPlace:349241,Sälfjällstorget
+NSR:StopPlace:64074,SSR:StopPlace:325536,SSR:StopPlace:325536,Högfjällshotellet
+NSR:StopPlace:64075,SSR:StopPlace:366919,SSR:StopPlace:366919,Högfjällscenter
+NSR:StopPlace:64076,SSR:StopPlace:325684,SSR:StopPlace:325684,Tandådalen Fjällkyrkan
+NSR:StopPlace:64077,SSR:StopPlace:352695,SSR:StopPlace:352695,Sälen Tandådalstorget
+NSR:StopPlace:64078,SSR:StopPlace:324354,SSR:StopPlace:324354,Hundfjället hotellet
+NSR:StopPlace:64079,SSR:StopPlace:309095,SSR:StopPlace:309095,Stöten Hotellet
+NSR:StopPlace:64080,SSR:StopPlace:306774,SSR:StopPlace:306774,"Coop Toriarondellen, Torsby"
+NSR:StopPlace:64086,SSR:StopPlace:307728,SSR:StopPlace:307728,Norrköping Centralstation
+NSR:StopPlace:64087,SSR:StopPlace:308240,SSR:StopPlace:308240,Linköping Centralstation
+NSR:StopPlace:64088,SSR:StopPlace:334805,SSR:StopPlace:334805,Nässjö Resecentrum
+NSR:StopPlace:64089,SSR:StopPlace:306339,SSR:StopPlace:306339,Alvesta station
+NSR:StopPlace:64090,SSR:StopPlace:306240,SSR:StopPlace:306240,Alvesta station
+NSR:StopPlace:64091,SSR:StopPlace:306339,SSR:StopPlace:306339,Alvesta station
+NSR:StopPlace:64092,SSR:StopPlace:307255,SSR:StopPlace:307255,Hässleholm Centralstation
+NSR:StopPlace:64093,SSR:StopPlace:356779,SSR:StopPlace:356779,Eslöv station
+NSR:StopPlace:64095,SSR:StopPlace:338971,SSR:StopPlace:338971,Storulvån Fjällstation
+NSR:StopPlace:64096,SSR:StopPlace:307921,SSR:StopPlace:307921,Ramundberget
+NSR:StopPlace:64097,SSR:StopPlace:306231,SSR:StopPlace:306231,Funäsdalen busstation
+NSR:StopPlace:64098,SSR:StopPlace:339216,SSR:StopPlace:339216,Vemdalsskalet Skistar Gästserv
+NSR:StopPlace:64099,SSR:StopPlace:329551,SSR:StopPlace:329551,Vemdalsskalet
+NSR:StopPlace:64100,SSR:StopPlace:367033,SSR:StopPlace:367033,Edsåsdalen
+NSR:StopPlace:64101,SSR:StopPlace:309786,SSR:StopPlace:309786,Trillevallen
+NSR:StopPlace:64102,SSR:StopPlace:367051,SSR:StopPlace:367051,Vålådalens fjällstation
+NSR:StopPlace:64103,SSR:StopPlace:366923,SSR:StopPlace:366923,Tingsryd terminal
+NSR:StopPlace:64104,SSR:StopPlace:326097,SSR:StopPlace:326097,Centrum väst
+NSR:StopPlace:64105,SSR:StopPlace:320975,SSR:StopPlace:320975,Karlshamn Resecentrum
+NSR:StopPlace:64106,SSR:StopPlace:319868,SSR:StopPlace:319868,Ronneby Resecentrum
+NSR:StopPlace:64132,SSR:StopPlace:330394,SSR:StopPlace:330394,Mjölby
+NSR:StopPlace:64147,SSR:StopPlace:335823,SSR:StopPlace:335823,Åsarna Södra
+NSR:StopPlace:64148,SSR:StopPlace:339074,SSR:StopPlace:339074,Björnrike centrat
+NSR:StopPlace:64149,SSR:StopPlace:348360,SSR:StopPlace:348360,"Björnrike, Torg"
+NSR:StopPlace:64150,SSR:StopPlace:348607,SSR:StopPlace:348607,"Storhogna, M"
+NSR:StopPlace:64151,SSR:StopPlace:339164,SSR:StopPlace:339164,Klövsjö skidområde
+NSR:StopPlace:64152,SSR:StopPlace:315904,SSR:StopPlace:315904,Åre Björnen
+NSR:StopPlace:64153,SSR:StopPlace:339021,SSR:StopPlace:339021,Storhogna hotell
+NSR:StopPlace:64154,SSR:StopPlace:309830,SSR:StopPlace:309830,Bruksvallarna Stig Myhrs
+NSR:StopPlace:64155,SSR:StopPlace:359354,SSR:StopPlace:359354,Skalspasset/Pass Express
+NSR:StopPlace:64171,SSR:StopPlace:332494,SSR:StopPlace:332494,Gamlestaden
+NSR:StopPlace:64172,SSR:StopPlace:338801,SSR:StopPlace:338801,Borlänge resecentrum
+NSR:StopPlace:64173,SSR:StopPlace:356627,SSR:StopPlace:356627,Falun resecentrum
+NSR:StopPlace:64174,SSR:StopPlace:363298,SSR:StopPlace:363298,Mora resecentrum
+NSR:StopPlace:64175,SSR:StopPlace:308055,SSR:StopPlace:308055,Skövde Centralstation
+NSR:StopPlace:64176,SSR:StopPlace:309623,SSR:StopPlace:309623,Alingsås station
+NSR:StopPlace:64179,SSR:StopPlace:325336,SSR:StopPlace:325336,Jönköping Centralstation
+NSR:StopPlace:64180,SSR:StopPlace:332838,SSR:StopPlace:332838,TegetornetTegefjäll
+NSR:StopPlace:64181,SSR:StopPlace:328714,SSR:StopPlace:328714,Södertälje hamn
+NSR:StopPlace:64244,SSR:StopPlace:323103,SSR:StopPlace:323103,Falköping C
+NSR:StopPlace:64459,SSR:StopPlace:353678,SSR:StopPlace:353678,Arlanda flygplats
+NSR:StopPlace:64504,SSR:StopPlace:337465,SSR:StopPlace:337465,Åstorp station
+NSR:StopPlace:64515,SSR:StopPlace:320401,SSR:StopPlace:320401,Arlanda terminal 2 och 3
+NSR:StopPlace:64519,SSR:StopPlace:330863,SSR:StopPlace:330863,Kramfors
+NSR:StopPlace:64523,SSR:StopPlace:334805,SSR:StopPlace:334805,Nässjö Resecentrum
+NSR:StopPlace:64524,SSR:StopPlace:364977,SSR:StopPlace:364977,Södra station
+NSR:StopPlace:659,SSR:StopPlace:347420,NSR:StopPlace:659,Trondheim S
+NSR:StopPlace:681,SSR:StopPlace:344937,SSR:StopPlace:344937,Trollhättan station
+NSR:StopPlace:683,SSR:StopPlace:327225,SSR:StopPlace:327225,Trollhättan resecentrum
+NSR:StopPlace:70,SSR:StopPlace:327318,NSR:StopPlace:70,Rygge stasjon
+NSR:StopPlace:70,SSR:StopPlace:349808,NSR:StopPlace:70,Rygge stasjon
+NSR:StopPlace:72,SSR:StopPlace:327263,NSR:StopPlace:72,Rygge stasjon
+NSR:StopPlace:73,SSR:StopPlace:343487,SSR:StopPlace:343487,Ed station
+NSR:StopPlace:7310,SSR:StopPlace:311660,NSR:StopPlace:7310,Trysil busstasjon
+NSR:StopPlace:7329,SSR:StopPlace:328493,NSR:StopPlace:7329,Trysil Turistsenter
+NSR:StopPlace:7329,SSR:StopPlace:355066,NSR:StopPlace:7329,Trysil Turistsenter
+NSR:StopPlace:78,SSR:StopPlace:343536,SSR:StopPlace:343536,Ed station
+NSR:StopPlace:8314,SSR:StopPlace:333352,SSR:StopPlace:333352,"Tallmon, Charlottenberg"
+NSR:StopPlace:8316,SSR:StopPlace:315673,SSR:StopPlace:315673,Charlottenberg resecentrum
+NSR:StopPlace:84,SSR:StopPlace:327427,NSR:StopPlace:84,Råde stasjon
+NSR:StopPlace:84,SSR:StopPlace:349897,NSR:StopPlace:84,Råde stasjon
+NSR:StopPlace:94,SSR:StopPlace:327644,NSR:StopPlace:94,Sarpsborg stasjon
+NSR:StopPlace:94,SSR:StopPlace:350031,NSR:StopPlace:94,Sarpsborg stasjon
+NSR:StopPlace:9673,SSR:StopPlace:326806,NSR:StopPlace:9673,Skarnes stasjon
