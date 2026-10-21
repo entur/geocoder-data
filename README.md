@@ -10,7 +10,9 @@ country-boundaries.osm
 --------
 Originally imported from https://josm.openstreetmap.de/export/HEAD/josm/trunk/resources/data/boundaries.osm
 
-Manually edited with JOSM to improve border accuracy
+Manually edited with JOSM to improve border accuracy. The land borders between Norway, Sweden,
+Finland, Russia and Denmark-Germany were later replaced with OSM's, simplified to 50 m (25 m for
+Norway-Russia); they are within about 70 m of OSM.
 
 Converting to `.geojson`:
 ```
