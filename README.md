@@ -25,3 +25,12 @@ cd countryboundaries/generator
 ../gradlew build
 java -jar build/libs/generator-all.jar path/to/country-boundaries.osm 60 30
 ```
+
+License
+-------
+`country-boundaries.osm` is derived from OpenStreetMap data and is licensed under the
+[Open Database License (ODbL) 1.0](https://opendatacommons.org/licenses/odbl/1-0/),
+© OpenStreetMap contributors.
+
+The other files are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0). See [LICENSE.txt](LICENSE.txt).
